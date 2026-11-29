@@ -43,7 +43,7 @@ Here's How I Can Help :
 
 🌟 My Goal :
 
-I build software that solves real business problems—not just websites.
+I build software that solves real business problems, not just websites.
 
 Whether you need a SaaS platform, business dashboard, custom web application, AI-powered solution, Shopify store, or full-stack website, I'm committed to delivering reliable, scalable, and high-quality results.
 
